@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simulador 1 - Universae</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <header>
+        <img src="imagenesu/HeaderWebUniversae.png" alt="Universae" class="logo" onclick="window.location.href='index.html'">
+    </header>
+
+    <main>
+        <h1>Mantenimiento de los equipos y herramientas de extinción de incendios forestales</h1>
+        <div class="simulator-container">
+            <div class="iframe-container">
+                <iframe src="https://html-classic.itch.zone/html/8771221/index.html" frameborder="0" width="1200px" height="300px"></iframe>
+            </div>
+            
+            <div class="simulator-info">
+                <h2>Detalles del Simulador</h2>
+                <p><strong>Grado:</strong> Coordinación de emergencias y protección civil</p>
+                <p><strong>Asignatura:</strong> Gestión de recursos de emergencias y protección civil</p>
+                <p><strong>Unidad:</strong> Planificación y supervisión del mantenimiento de equipos</p>
+                <p><strong>Descripción:</strong> En un campo de prácticas sumido en el desorden, tienes que encontrar y colocar las partes de los EPIs utilizados en la extinción de incendios forestales.</p>
+                <p><strong>Duración:</strong> 10 minutos</p>
+                <p><strong>Nivel de dificultad:</strong> Fácil</p>
+            </div>
+            <div class="simulator-images">
+                <img src="imagenesu/Embarque0.png" alt="Imagen 1" onclick="openLightbox(this)">
+                <img src="imagenesu/Embarque1.png" alt="Imagen 1" onclick="openLightbox(this)">
+                <img src="imagenesu/Embarque2.png" alt="Imagen 1" onclick="openLightbox(this)">
+                <img src="imagenesu/Embarque3.png" alt="Imagen 1" onclick="openLightbox(this)">
+                <img src="imagenesu/Embarque4.png" alt="Imagen 1" onclick="openLightbox(this)">
+                
+                <!-- Añadir más imágenes según sea necesario -->
+            </div>
+        </div>
+
+           <!-- Lightbox -->
+           <div id="lightbox" class="lightbox" onclick="closeLightbox(event)">
+            <span class="close" onclick="closeLightbox(event)">&times;</span>
+            <div class="lightbox-content">
+                <img id="lightboxImage" src="" alt="">
+                <div class="lightbox-navigation">
+                    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+                    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="social-media">
+            <a href="https://www.facebook.com/UNIVERSAE/" target="_blank"><i class="fab fa-facebook"></i></a>
+            <a href="https://www.instagram.com/_universae/?hl=es" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.youtube.com/c/UNIVERSAE_FP" target="_blank"><i class="fab fa-youtube"></i></a>
+            <a href="https://www.twitch.tv/UNIVERSAE" target="_blank"><i class="fab fa-twitch"></i></a>
+            <a href="https://www.linkedin.com/school/universae" target="_blank"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.tiktok.com/@_universae" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="https://twitter.com/_Universae" target="_blank"><i class="fab fa-twitter"></i></a>
+            <a href="https://universae.com" target="_blank"><i class="fas fa-globe"></i></a>
+        </div>
+    </footer>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
+
